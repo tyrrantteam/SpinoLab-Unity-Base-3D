@@ -1,7 +1,9 @@
 using Base.Core;
+using JinGroup.Base.LoadData;
 using JinGroup.UI.Common.Setting;
 using LitMotion;
 using LitMotion.Extensions;
+using Mono.Cecil.Cil;
 using Sirenix.OdinInspector;
 using TMPro;
 using UI.LoadingScene;
@@ -33,9 +35,9 @@ public class UIGameController : SingletonMono<UIGameController>
     // Lưu vị trí sibling gốc của headerUIController để CloseResource khôi phục
 
     [Header("Bottom bar slide")] public Button btnCloseBanner;
-    
+    public int currentDifficulty;
     private int _headerOriginalSiblingIndex;
-
+    private DataLoopLevelController dataLoopLevelController;
     protected override void Awake()
     {
         base.Awake();
@@ -43,7 +45,7 @@ public class UIGameController : SingletonMono<UIGameController>
         _bottomBarRestAnchoredPosition = _bottomBarRect.anchoredPosition;
         var usingBannerAds = GameManager.Instance.DataAds.UsingBannerAds;
         BannerAdsBar.gameObject.SetActive(usingBannerAds);
-
+        dataLoopLevelController = LoadResourceController.Instance.LoadDataLoopLevel();
         // Ghi nhớ vị trí ban đầu của header trong Canvas
         _headerOriginalSiblingIndex = headerUIController.transform.GetSiblingIndex();
         btnCloseBanner.onClick.AddListener(OnCloseBannerButton);
@@ -75,7 +77,8 @@ public class UIGameController : SingletonMono<UIGameController>
     public void SetLevelText(int numberLevel)
     {
         levelText.text = "LEVEL " + numberLevel.ToString();
-        if(numberLevel == 5 || numberLevel == 6)
+        currentDifficulty = dataLoopLevelController.GetDifficulty(numberLevel);
+        if (currentDifficulty == 5 || currentDifficulty == 6)
         {
             SetWarningHardLevel();
         }
