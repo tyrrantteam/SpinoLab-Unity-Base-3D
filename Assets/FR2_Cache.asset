@@ -15,7 +15,72 @@ MonoBehaviour:
   _autoRefresh: 0
   _curCacheVersion: 2.1
   _disabled: 0
-  AssetList: []
+  AssetList:
+  - guid: b0629a721931e9f48992861e97177ba8
+    type: 9
+    m_fileInfoHash: 69787.png
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 69787
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796028608
+    m_fileWriteTS: 1796028564
+    m_cachefileWriteTS: 1796028564
+    refreshStamp: 136
+    UseGUIDsList: []
+  - guid: 580ae1892cb43aa4f9ac8044c06066cd
+    type: 1
+    m_fileInfoHash: 
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 0
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796030031
+    m_fileWriteTS: 0
+    m_cachefileWriteTS: 0
+    refreshStamp: 136
+    UseGUIDsList: []
+  - guid: 777b8f5faea3abb44acb3a361f39f79a
+    type: 9
+    m_fileInfoHash: 60744.otf
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 60744
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796030040
+    m_fileWriteTS: 1796030040
+    m_cachefileWriteTS: 1796030040
+    refreshStamp: 136
+    UseGUIDsList: []
+  - guid: 3b4f6b30043ff354e8fa141b6bf7a734
+    type: 5
+    m_fileInfoHash: 885.renderTexture
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 885
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796030208
+    m_fileWriteTS: 1796030208
+    m_cachefileWriteTS: 1796030208
+    refreshStamp: 136
+    UseGUIDsList: []
+  - guid: 44b3bc0a4005eba45aa6e38dc1f0a466
+    type: 0
+    m_fileInfoHash: 
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 0
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 0
+    m_fileWriteTS: 0
+    m_cachefileWriteTS: 0
+    refreshStamp: 136
+    UseGUIDsList: []
   setting:
     alternateColor: 1
     excludeTypes: 0
