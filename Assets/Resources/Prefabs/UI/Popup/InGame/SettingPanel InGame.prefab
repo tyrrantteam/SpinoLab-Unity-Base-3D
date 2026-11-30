@@ -639,7 +639,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: 21300000, guid: 04de74f02a278124e9c68430f79b7d31, type: 3}
-  m_Type: 0
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1289,7 +1289,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4835365151290128609, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_fontSize
-      value: 56.8
+      value: 61.65
       objectReference: {fileID: 0}
     - target: {fileID: 6734377474022911447, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_SizeDelta.x
@@ -1309,7 +1309,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7007472997570377898, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_fontSize
-      value: 56.75
+      value: 60.75
       objectReference: {fileID: 0}
     - target: {fileID: 7136883217560860326, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_SizeDelta.x
@@ -1409,7 +1409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8918304792240315873, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_fontSize
-      value: 56
+      value: 57.7
       objectReference: {fileID: 0}
     - target: {fileID: 8962163332574869297, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_SizeDelta.x

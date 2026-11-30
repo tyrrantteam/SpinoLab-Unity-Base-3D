@@ -27,7 +27,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 377
+    refreshStamp: 547
     UseGUIDsList:
     - guid: 68e6db2ebdc24f95958faec2be5558d6
       ids: 30000000
@@ -44,7 +44,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 377
+    refreshStamp: 547
     UseGUIDsList:
     - guid: 68e6db2ebdc24f95958faec2be5558d6
       ids: 30000000
@@ -61,7 +61,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 377
+    refreshStamp: 547
     UseGUIDsList: []
   - guid: e580582f0b405f44a88a1fa3a0083379
     type: 9
@@ -74,8 +74,168 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053803
     m_fileWriteTS: 1796053803
     m_cachefileWriteTS: 1796053803
-    refreshStamp: 377
+    refreshStamp: 547
     UseGUIDsList: []
+  - guid: 8be5852c821466d42a8d0c902b548093
+    type: 5
+    m_fileInfoHash: 81976.prefab
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 81976
+    m_assetChangeTS: 1796058138
+    m_fileInfoReadTS: 1796058138
+    m_fileWriteTS: 1796058138
+    m_cachefileWriteTS: 1796058138
+    refreshStamp: 547
+    UseGUIDsList:
+    - guid: fe87c0e1cc204ed48ad3b37840f39efc
+      ids: 73000000
+    - guid: 5e4c6105eacc09e4c86e36f5b18cb736
+      ids: d5000000
+    - guid: f2c8beb2a6e88104fb62184ad54b4577
+      ids: 73000000
+    - guid: 8726904960915274abb6212761122a15
+      ids: 73000000
+    - guid: 2742b1754f1332d4c8e5927bd7ed5a74
+      ids: d5000000
+    - guid: 4e29b1a8efbd4b44bb3f3716e73f07ff
+      ids: 73000000
+    - guid: 288ab8463c738a347bd794fa4d7a6841
+      ids: d5000000
+    - guid: f4688fdb7df04437aeb418b961361dc5
+      ids: 73000000
+    - guid: 3d71b06015337594cbb2a29041bc89e8
+      ids: 72000000
+    - guid: 2e0a159818d9fb5469e48553394471c4
+      ids: 15000000
+    - guid: 1d4678f351505fe4882eaa5359ced3ff
+      ids: d5000000
+    - guid: 981a3af81ba78bd4dab3d72191f5138a
+      ids: 73000000
+    - guid: 0000000000000000f000000000000000
+      ids: 00000000
+    - guid: e72e5dd8866651b40a07a4d1fe0b01f7
+      ids: 73000000
+    - guid: 41a50cbf4a1529745a686608e6a9a667
+      ids: 73000000
+    - guid: fcf7dcf2575bddd49a95327b9ceddf90
+      ids: d5000000
+    - guid: 8bf415661ab31644781ff6ce9874c1e8
+      ids: d5000000
+    - guid: 8970f17a4acb7a042b318ad09f8b3cae
+      ids: 15000000
+    - guid: e40df26bab71dc349b726c20906f8f3a
+      ids: d5000000
+    - guid: 13bcf93df68c8fd4790c90ace475d049
+      ids: d5000000
+    - guid: 04de74f02a278124e9c68430f79b7d31
+      ids: d5000000
+    - guid: ae8ec263b4ba2bf49a83dbf49eede601
+      ids: 73000000
+    - guid: 7c018689ba850574f914d9f4f6f4a25d
+      ids: 73000000
+    - guid: aa62cb68055727c42bac57a0c464f887
+      ids: 15000000
+    - guid: c1937a184d15f7e408af68976c218bcf
+      ids: d5000000
+    - guid: 3844709c67e2b45249984fc8920a0728
+      ids: e9030000
+    - guid: 086535fe746a24b5a9e8e6936063074c
+      ids: e9030000
+  - guid: e40df26bab71dc349b726c20906f8f3a
+    type: 9
+    m_fileInfoHash: 387589.png
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 387589
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796056666
+    m_fileWriteTS: 1796056666
+    m_cachefileWriteTS: 1796056666
+    refreshStamp: 547
+    UseGUIDsList: []
+  - guid: d2728385d404dce48bef5d209ff2212c
+    type: 9
+    m_fileInfoHash: 467689.png
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 467689
+    m_assetChangeTS: 0
+    m_fileInfoReadTS: 1796056666
+    m_fileWriteTS: 1796056666
+    m_cachefileWriteTS: 1796056666
+    refreshStamp: 547
+    UseGUIDsList: []
+  - guid: db0734add9bf0fd45a75273a2c6e9fe5
+    type: 5
+    m_fileInfoHash: 83151.prefab
+    m_assetbundle: 
+    m_addressable: 
+    m_atlas: 
+    m_fileSize: 83151
+    m_assetChangeTS: 1796058123
+    m_fileInfoReadTS: 1796058124
+    m_fileWriteTS: 1796058123
+    m_cachefileWriteTS: 1796058123
+    refreshStamp: 547
+    UseGUIDsList:
+    - guid: fe87c0e1cc204ed48ad3b37840f39efc
+      ids: 73000000
+    - guid: 33c5a03f8b7dc2745856ae95b09a6f52
+      ids: d5000000
+    - guid: f2c8beb2a6e88104fb62184ad54b4577
+      ids: 73000000
+    - guid: 8726904960915274abb6212761122a15
+      ids: 73000000
+    - guid: 2742b1754f1332d4c8e5927bd7ed5a74
+      ids: d5000000
+    - guid: 4e29b1a8efbd4b44bb3f3716e73f07ff
+      ids: 73000000
+    - guid: 288ab8463c738a347bd794fa4d7a6841
+      ids: d5000000
+    - guid: f4688fdb7df04437aeb418b961361dc5
+      ids: 73000000
+    - guid: 3d71b06015337594cbb2a29041bc89e8
+      ids: 72000000
+    - guid: 2e0a159818d9fb5469e48553394471c4
+      ids: 15000000
+    - guid: 1d4678f351505fe4882eaa5359ced3ff
+      ids: d5000000
+    - guid: 981a3af81ba78bd4dab3d72191f5138a
+      ids: 73000000
+    - guid: 0000000000000000f000000000000000
+      ids: 00000000
+    - guid: e72e5dd8866651b40a07a4d1fe0b01f7
+      ids: 73000000
+    - guid: 482d85536afa3ca41bbb9086728f71f9
+      ids: 73000000
+    - guid: fcf7dcf2575bddd49a95327b9ceddf90
+      ids: d5000000
+    - guid: 8bf415661ab31644781ff6ce9874c1e8
+      ids: d5000000
+    - guid: 8970f17a4acb7a042b318ad09f8b3cae
+      ids: 15000000
+    - guid: e40df26bab71dc349b726c20906f8f3a
+      ids: d5000000
+    - guid: 13bcf93df68c8fd4790c90ace475d049
+      ids: d5000000
+    - guid: 04de74f02a278124e9c68430f79b7d31
+      ids: d5000000
+    - guid: ae8ec263b4ba2bf49a83dbf49eede601
+      ids: 73000000
+    - guid: 7c018689ba850574f914d9f4f6f4a25d
+      ids: 73000000
+    - guid: aa62cb68055727c42bac57a0c464f887
+      ids: 15000000
+    - guid: c1937a184d15f7e408af68976c218bcf
+      ids: d5000000
+    - guid: 3844709c67e2b45249984fc8920a0728
+      ids: e9030000
+    - guid: 086535fe746a24b5a9e8e6936063074c
+      ids: e9030000
   setting:
     alternateColor: 1
     excludeTypes: 0
