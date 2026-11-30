@@ -681,9 +681,9 @@ MonoBehaviour:
   bundleNameText: {fileID: 7015253041218789303}
   bundlePriceText: {fileID: 360438602030404904}
   rewards:
-  - {fileID: 4827101803538299175}
-  - {fileID: 8294344516114080554}
-  - {fileID: 3615004959203652411}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   goldNumber: {fileID: 1456418169622824721}
   heartNumber: {fileID: 0}
   timeTxt: {fileID: 874919306909087683}
@@ -843,44 +843,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
---- !u!114 &3615004959203652411 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6843264359208032644, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
-  m_PrefabInstance: {fileID: 7841676754244889279}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9726f5f2b9a33304db19f1fbfc916052, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &4827101803538299175 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3327725774092915608, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
-  m_PrefabInstance: {fileID: 7841676754244889279}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9726f5f2b9a33304db19f1fbfc916052, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!224 &5013419271783360324 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2972381483291561467, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
   m_PrefabInstance: {fileID: 7841676754244889279}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &8294344516114080554 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2290173947851049365, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
-  m_PrefabInstance: {fileID: 7841676754244889279}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9726f5f2b9a33304db19f1fbfc916052, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &8114271912346107368
 PrefabInstance:
   m_ObjectHideFlags: 0

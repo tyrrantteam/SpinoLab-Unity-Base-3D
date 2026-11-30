@@ -240,10 +240,10 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 4520348581652785086}
   - {fileID: 2547397019240193792}
-  - {fileID: 1762013212528085355}
+  - {fileID: 4520348581652785086}
   - {fileID: 5597114652028877644}
+  - {fileID: 1762013212528085355}
   - {fileID: 8553788650392468460}
   - {fileID: 3810465567748896438}
   m_Father: {fileID: 0}
@@ -416,7 +416,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -9.3008, y: 75.158936}
+  m_AnchoredPosition: {x: 327, y: 75.158936}
   m_SizeDelta: {x: 245.44, y: 280.2536}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1105118693888598143
@@ -926,7 +926,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2972381483291561467, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 297.18106
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 2972381483291561467, guid: 7c895f4edde475a49ad231c78bbce1de, type: 3}
       propertyPath: m_AnchoredPosition.y
