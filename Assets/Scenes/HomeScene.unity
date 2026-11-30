@@ -1016,7 +1016,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5ed3fed0fd28ccc44b0a2f07a03da9ab, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6bd679a0001dc3748a8f23a6d6efb8fd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4371,18 +4371,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4436544042345962549}
     m_Modifications:
-    - target: {fileID: 718750718157028014, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -43
-      objectReference: {fileID: 0}
-    - target: {fileID: 3503989345366701911, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -43
-      objectReference: {fileID: 0}
-    - target: {fileID: 5906387557300693928, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -43
-      objectReference: {fileID: 0}
     - target: {fileID: 7399111651780382145, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -4466,10 +4454,6 @@ PrefabInstance:
     - target: {fileID: 8250831663222057163, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
       propertyPath: m_Name
       value: Top
-      objectReference: {fileID: 0}
-    - target: {fileID: 8250831663222057163, guid: b07efacdf07bb7b4184f3f3da63d07d3, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
