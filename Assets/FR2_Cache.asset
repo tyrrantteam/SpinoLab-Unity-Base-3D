@@ -27,7 +27,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 372
+    refreshStamp: 377
     UseGUIDsList:
     - guid: 68e6db2ebdc24f95958faec2be5558d6
       ids: 30000000
@@ -44,7 +44,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 372
+    refreshStamp: 377
     UseGUIDsList:
     - guid: 68e6db2ebdc24f95958faec2be5558d6
       ids: 30000000
@@ -61,7 +61,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053565
     m_fileWriteTS: 1796053543
     m_cachefileWriteTS: 1796053543
-    refreshStamp: 372
+    refreshStamp: 377
     UseGUIDsList: []
   - guid: e580582f0b405f44a88a1fa3a0083379
     type: 9
@@ -74,7 +74,7 @@ MonoBehaviour:
     m_fileInfoReadTS: 1796053803
     m_fileWriteTS: 1796053803
     m_cachefileWriteTS: 1796053803
-    refreshStamp: 372
+    refreshStamp: 377
     UseGUIDsList: []
   setting:
     alternateColor: 1
