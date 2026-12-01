@@ -11,16 +11,23 @@ public class ProcessMechanicController : MonoBehaviour
     private const string MechanicUnlockFormat = "New Mechanic Unlock at level {0}";
     private const string LevelUnlockText = "New Level unlock";
 
-    [SerializeField] private Image fillLoadingProcess;
-    [SerializeField] private Image mechanicUnlock;
-    [SerializeField] private TextMeshProUGUI numberProcessPercentTxt;
-    [SerializeField] private Image winImage;
-    [SerializeField] private TextMeshProUGUI mechanicUnlockTxt;
-    [SerializeField] private float percentAnimDuration = 0.6f;
-
-    private int currentLevel;
-    private DataProcessMechanic processMechanicData;
-    private Tween _percentTween;
+    [SerializeField] private Image               fillLoadingProcess;
+    [SerializeField] private Image               gift;
+    [SerializeField] private Image               mechanicUnlock;
+    [SerializeField] private TextMeshProUGUI     numberProcessPercentTxt;
+    [SerializeField] private Image               winImage;
+    [SerializeField] private TextMeshProUGUI     mechanicUnlockTxt;
+    [SerializeField] private float               percentAnimDuration = 0.6f;
+    [SerializeField] private GameObject          iconGift;
+    [SerializeField] private GameObject          mechanicSprite;
+    [SerializeField] private float               giftScaleInDuration      = 0.3f;
+    [SerializeField] private float               giftScaleOutDuration     = 0.25f;
+    [SerializeField] private float               mechanicScaleInDuration  = 0.3f;
+    private                  int                 currentLevel;
+    private                  DataProcessMechanic processMechanicData;
+    private                  Tween               _percentTween;
+    private                  Tween               _giftInTween;
+    private                  Sequence            _revealSequence;
 
     private void Awake()
     {
@@ -37,13 +44,23 @@ public class ProcessMechanicController : MonoBehaviour
 
     private void OnDisable()
     {
+        KillTweens();
+    }
+
+    private void KillTweens()
+    {
         _percentTween?.Kill();
         _percentTween = null;
+        _giftInTween?.Kill();
+        _giftInTween = null;
+        _revealSequence?.Kill();
+        _revealSequence = null;
     }
 
     public void RefreshUI()
     {
-        _percentTween?.Kill();
+        KillTweens();
+        ResetRevealState();
 
         currentLevel = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
 
@@ -67,14 +84,8 @@ public class ProcessMechanicController : MonoBehaviour
         SetMechanicProgressActive(true);
         SetWinStateActive(false);
 
-        if (nextMechanic.imgMechanic != null)
-        {
-            if (fillLoadingProcess != null)
-                fillLoadingProcess.sprite = nextMechanic.imgMechanic;
-
-            if (mechanicUnlock != null)
-                mechanicUnlock.sprite = nextMechanic.imgMechanic;
-        }
+        if (nextMechanic.imgMechanic != null && mechanicUnlock != null)
+            mechanicUnlock.sprite = nextMechanic.imgMechanic;
 
         if (mechanicUnlockTxt != null)
             mechanicUnlockTxt.text = string.Format(MechanicUnlockFormat, unlockLevel);
@@ -83,7 +94,22 @@ public class ProcessMechanicController : MonoBehaviour
         int fromPercent = GetFromPercent(toPercent);
 
         ApplyPercent(fromPercent);
-        AnimatePercent(fromPercent, toPercent);
+        PlayGiftIn(() => AnimatePercent(fromPercent, toPercent));
+    }
+
+    // Gift pops in 0 -> 1, then the fill starts animating.
+    private void PlayGiftIn(TweenCallback onComplete)
+    {
+        if (iconGift == null)
+        {
+            onComplete?.Invoke();
+            return;
+        }
+
+        _giftInTween = iconGift.transform
+            .DOScale(1f, giftScaleInDuration)
+            .SetEase(Ease.OutBack)
+            .OnComplete(onComplete);
     }
 
     private void ShowAllMechanicsCompleted()
@@ -111,8 +137,7 @@ public class ProcessMechanicController : MonoBehaviour
     {
         if (Mathf.Approximately(fromPercent, toPercent))
         {
-            ApplyPercent(toPercent);
-            SaveProgressPercent(toPercent);
+            OnFillComplete(toPercent);
             return;
         }
 
@@ -127,7 +152,53 @@ public class ProcessMechanicController : MonoBehaviour
                 toPercent,
                 percentAnimDuration)
             .SetEase(Ease.OutQuad)
-            .OnComplete(() => SaveProgressPercent(toPercent));
+            .OnComplete(() => OnFillComplete(toPercent));
+    }
+
+    private void OnFillComplete(int percent)
+    {
+        ApplyPercent(percent);
+        SaveProgressPercent(percent);
+
+        if (percent >= 100)
+            PlayRevealMechanic();
+    }
+
+    // Gift shrinks to 0, then the mechanic sprite grows to 1.
+    private void PlayRevealMechanic()
+    {
+        _revealSequence?.Kill();
+        _revealSequence = DOTween.Sequence();
+
+        if (iconGift != null)
+            _revealSequence.Append(iconGift.transform.DOScale(0f, giftScaleOutDuration).SetEase(Ease.InBack));
+
+        // mechanicUnlock + mechanicSprite grow together, only after the gift is gone.
+        _revealSequence.AppendInterval(0f);
+        foreach (var target in GetMechanicRevealTargets())
+            _revealSequence.Join(target.DOScale(1f, mechanicScaleInDuration).SetEase(Ease.OutBack));
+    }
+
+    private void ResetRevealState()
+    {
+        if (iconGift != null)
+            iconGift.transform.localScale = Vector3.zero;
+
+        // Mechanic stays hidden until the progress reaches 100%.
+        foreach (var target in GetMechanicRevealTargets())
+            target.localScale = Vector3.zero;
+    }
+
+    private System.Collections.Generic.IEnumerable<Transform> GetMechanicRevealTargets()
+    {
+        Transform unlockTf = mechanicUnlock != null ? mechanicUnlock.transform : null;
+        Transform spriteTf = mechanicSprite != null ? mechanicSprite.transform : null;
+
+        if (unlockTf != null)
+            yield return unlockTf;
+
+        if (spriteTf != null && spriteTf != unlockTf)
+            yield return spriteTf;
     }
 
     private void ApplyPercent(int percent)
@@ -135,7 +206,7 @@ public class ProcessMechanicController : MonoBehaviour
         int clamped = Mathf.Clamp(percent, 0, 100);
 
         if (fillLoadingProcess != null)
-            fillLoadingProcess.fillAmount = 1 - clamped / 100f;
+            fillLoadingProcess.fillAmount = clamped / 100f;
 
         if (numberProcessPercentTxt != null)
             numberProcessPercentTxt.text = $"{clamped}%";

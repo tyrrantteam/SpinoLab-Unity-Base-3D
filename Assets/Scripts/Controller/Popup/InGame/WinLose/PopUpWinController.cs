@@ -5,30 +5,32 @@ using JinGroup.Common.UIBaseController;
 using TMPro;
 using UI.LoadingScene;
 using UnityEngine;
+using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 public class PopUpWinController : PopupBaseController
 {
     private int _level;
 
-    [SerializeField] private Button nextLevelBtn;
-    [SerializeField] private Button nextProcess;
+    [FormerlySerializedAs("nextLevelBtn")] [SerializeField]
+    private Button btnContinue;
 
-    //[SerializeField] private Button tryAgain;
-    private                  bool                  checkClick;
-    [SerializeField] private RewardGaugeController rewardGauge;
-    [SerializeField] private CoinRewardFlyEffect    coinFlyEffect;
-    [SerializeField] private GameObject            process;
-    [SerializeField] private GameObject            textNextMechanic;
-    [SerializeField] private TextMeshProUGUI                  levelPreview;
+    [SerializeField] private Button              btnGoldDouble;
+    [SerializeField] private CoinRewardFlyEffect coinFlyEffect;
+    [SerializeField] private GameObject          process;
+    [SerializeField] private TextMeshProUGUI     levelPreview;
+
     [Header("Gold Text ")] [SerializeField]
-    private DataWinReward winReward;
+    private bool checkClick;
 
-    [SerializeField] private Text rewardText;
+    [SerializeField] private DataWinReward winReward;
+
+    [SerializeField] private TMP_Text rewardText;
 
     // Đảm bảo mỗi lần thắng chỉ cộng vàng 1 lần và chỉ chạy Transition 1 lần
     private bool _rewardClaimed;
     private bool _isTransitioning;
+    private int  _rewardMultiplier = 1;
 
     protected override void Awake()
     {
@@ -38,34 +40,53 @@ public class PopUpWinController : PopupBaseController
         levelPreview.text = $"Level {_level} passed";
     }
 
-
     protected override void OnEnable()
     {
         base.OnEnable();
-        rewardGauge.OnRewardResult += OnGetResult;
-        rewardGauge.OnRewardChange += OnRewardChange;
-        rewardText.text            =  GetRewardValue().ToString();
+        _rewardMultiplier = 1;
+        _rewardClaimed    = false;
+        _isTransitioning  = false;
+        UpdateRewardText();
 
-        _rewardClaimed           = false;
-        _isTransitioning         = false;
-        nextProcess.interactable = true;
+        // if (nextProcess != null)
+        //     nextProcess.interactable = true;
+
+        if (btnGoldDouble != null)
+            btnGoldDouble.interactable = true;
+
+        if (btnContinue != null)
+            btnContinue.interactable = true;
     }
+
     protected override void OnDisable()
     {
         base.OnDisable();
-        rewardGauge.OnRewardResult -= OnGetResult;
-        rewardGauge.OnRewardChange -= OnRewardChange;
-
         CancelInvoke(nameof(ActiveBtnNextDecor));
-        rewardGauge.transform.DOKill();
         process.transform.DOKill();
-        textNextMechanic.transform.DOKill();
+        // textNextMechanic.transform.DOKill();
     }
 
     protected override void ListenerButton()
     {
-        nextLevelBtn.onClick.AddListener(OnClickNext);
-        nextProcess.onClick.AddListener(OnNextProcess);
+        btnContinue.onClick.AddListener(OnClickNext);
+
+        if (btnGoldDouble != null)
+            btnGoldDouble.onClick.AddListener(OnClickGoldDouble);
+        // nextProcess.onClick.AddListener(OnNextProcess);
+    }
+
+    private void OnClickGoldDouble()
+    {
+        if (_rewardClaimed || _rewardMultiplier >= 2) return;
+
+        _rewardMultiplier          = 2;
+        btnGoldDouble.interactable = false;
+        UpdateRewardText();
+    }
+
+    private void UpdateRewardText()
+    {
+        rewardText.text = (GetRewardValue() * _rewardMultiplier).ToString();
     }
 
     private void OnRewardChange(int reward)
@@ -82,17 +103,22 @@ public class PopUpWinController : PopupBaseController
     /// <summary>
     /// Cộng vàng ngay lập tức (đúng 1 lần), hiệu ứng xu bay chỉ để hiển thị.
     /// </summary>
-    private void ClaimReward(int multiplier)
+    private void ClaimReward(int multiplier, System.Action onCoinsArrived = null)
     {
         if (_rewardClaimed) return;
         _rewardClaimed = true;
 
-        nextProcess.interactable = false;
+        // if (nextProcess != null)
+        //     nextProcess.interactable = false;
 
         var value = GetRewardValue() * multiplier;
         DataAccountPlayer.PlayerResourceData.ChangeGoldValue(value);
 
-        coinFlyEffect?.Play();
+        if (coinFlyEffect != null)
+            coinFlyEffect.Play(onCoinsArrived);
+        else
+            onCoinsArrived?.Invoke();
+
         Transition();
     }
 
@@ -104,36 +130,41 @@ public class PopUpWinController : PopupBaseController
             rewardLevel = 0;
         }
 
+        //todo:
+        if (rewardLevel > winReward.ContentContent.winReward.Count)
+        {
+            rewardLevel = 0;
+        }
+
         return winReward.ContentContent.winReward[rewardLevel].value;
     }
 
     private void OnNextProcess()
     {
-        // Bỏ qua thanh nhân: dừng gauge và nhận x1 vàng gốc
-        rewardGauge.StopWithoutResult();
         ClaimReward(1);
     }
 
     private void Transition()
     {
-        if (_isTransitioning) return;
-        _isTransitioning = true;
-
-        rewardGauge.transform.DOScale(0, 0.5f).OnComplete(() =>
-        {
-            nextProcess.interactable = false;
-            rewardText.gameObject.SetActive(false);
-            process.gameObject.SetActive(true);
-            textNextMechanic.gameObject.SetActive(true);
-            process.transform.DOScale(0.8f, 0.5f);
-            textNextMechanic.transform.DOScale(1, 0.5f);
-            rewardGauge.gameObject.SetActive(false);
-            Invoke(nameof(ActiveBtnNextDecor), 0.65f);
-        });
+        // if (_isTransitioning) return;
+        // _isTransitioning = true;
+        //
+        // rewardGauge.transform.DOScale(0, 0.5f).OnComplete(() =>
+        // {
+        //     nextProcess.interactable = false;
+        //     rewardText.gameObject.SetActive(false);
+        //     process.gameObject.SetActive(true);
+        //     // textNextMechanic.gameObject.SetActive(true);
+        //     process.transform.DOScale(0.8f, 0.5f);
+        //     // textNextMechanic.transform.DOScale(1, 0.5f);
+        //     rewardGauge.gameObject.SetActive(false);
+        //     Invoke(nameof(ActiveBtnNextDecor), 0.65f);
+        // });
     }
+
     private void ActiveBtnNextDecor()
     {
-        nextLevelBtn.gameObject.SetActive(true);
+        btnContinue.gameObject.SetActive(true);
     }
 
     private void OnTryAgain()
@@ -144,13 +175,22 @@ public class PopUpWinController : PopupBaseController
 
     private void OnClickNext()
     {
-        if (!checkClick)
-        {
-            checkClick = true;
-            GameController.Instance.CheckLevel();
-            SpecialOfferAdsService.OnLevelWon();
-            GameManager.Instance.LoadScene(SceneName.GamePlayScreen);
-        }
+        if (checkClick) return;
+        checkClick = true;
+
+        btnContinue.interactable = false;
+        if (btnGoldDouble != null)
+            btnGoldDouble.interactable = false;
+
+        // Add gold (x1 or x2), let the coins fly to the gold bar, then load the next level.
+        ClaimReward(_rewardMultiplier, LoadNextLevel);
+    }
+
+    private void LoadNextLevel()
+    {
+        GameController.Instance.CheckLevel();
+        SpecialOfferAdsService.OnLevelWon();
+        GameManager.Instance.LoadScene(SceneName.GamePlayScreen);
     }
 
     protected override void OnClosePopup()

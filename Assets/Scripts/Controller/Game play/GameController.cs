@@ -15,17 +15,18 @@ using Random = UnityEngine.Random;
 
 public class GameController : SingletonMono<GameController>
 {
-    [SerializeField] private GameObject confetiRainWin;
-    [SerializeField] private GameObject confetiStartWin;
-    [SerializeField] private GameObject fireWorkEffect;
-    [SerializeField] private UIGameController uIGameController;
-    [SerializeField] private BoosterManager boosterManager;
-    [SerializeField] private SpawnCircleEffectUI SpawnCircleEffectUI;
-    private MapManager _mapManager;
-    private DataProcessMechanic dataTut;
-    private GameConfig _gameConfig;
-    private DataLoopLevelController _dataLoopLevelController;
-    private int _currentLevel;
+    [SerializeField] private GameObject              confetiRainWin;
+    [SerializeField] private GameObject              confetiStartWin;
+    [SerializeField] private GameObject              fireWorkEffect;
+    [SerializeField] private UIGameController        uIGameController;
+    [SerializeField] private BoosterManager          boosterManager;
+    [SerializeField] private SpawnCircleEffectUI     SpawnCircleEffectUI;
+    private                  MapManager              _mapManager;
+    private                  DataProcessMechanic     dataTut;
+    private                  GameConfig              _gameConfig;
+    [SerializeField] private DataLoopLevelController _dataLoopLevelController;
+    private                  int                     _currentLevel;
+
     protected override void Awake()
     {
         base.Awake();
@@ -45,6 +46,7 @@ public class GameController : SingletonMono<GameController>
             _dataLoopLevelController = LoadResourceController.Instance.DataLoopLevelController();
         }
     }
+
     void Start()
     {
         InitData();
@@ -98,7 +100,9 @@ public class GameController : SingletonMono<GameController>
         if (!BoosterManager.IsNull)
             BoosterManager.Instance.TryShowDeferredPopups();
     }
+
     #region Onboarding
+
     public void TryShowMechanicUnlockPopup()
     {
         if (dataTut == null)
@@ -119,6 +123,7 @@ public class GameController : SingletonMono<GameController>
 
         popup.Setup(mechanicData, listIndex);
     }
+
     #endregion
 
     #region Resault
@@ -134,7 +139,8 @@ public class GameController : SingletonMono<GameController>
         if (levelNumber >= _dataLoopLevelController.levelStartRandom)
         {
             var newID = _dataLoopLevelController.levelRandom(levelNumber);
-            GameDebug.Log($"Level {levelNumber} is greater than or equal to levelStartRandom {_dataLoopLevelController.levelStartRandom}. New level ID: {newID}");
+            GameDebug.Log(
+                $"Level {levelNumber} is greater than or equal to levelStartRandom {_dataLoopLevelController.levelStartRandom}. New level ID: {newID}");
             playerPointProcessData.SetCurrentLevel(newID);
             playerPointProcessData.ChangeprogressConfigId();
         }
@@ -156,7 +162,6 @@ public class GameController : SingletonMono<GameController>
             SoundManager.Instance.PlaySound(SoundType.LevelCompleted);
             PopupManager.Instance.ShowPopup<PopUpWinController>();
         });
-       
     }
 
     public void SetLoseGame()
@@ -166,12 +171,12 @@ public class GameController : SingletonMono<GameController>
         HapticManager.Instance.PlayHapticFailure();
         SoundManager.Instance.PlaySound(SoundType.LevelFail);
         PopupManager.Instance.ShowPopup<PopUpLoseController>();
-      
     }
 
     #endregion
 
     #region Effect
+
     public void PlaySpawnIconBoosterItem(BoosterType type, Action onComplete = null, int spawnCount = 1)
     {
         var button = !BoosterManager.IsNull ? BoosterManager.Instance.GetBoosterButton(type) : null;
@@ -199,5 +204,6 @@ public class GameController : SingletonMono<GameController>
         else
             wrappedOnComplete();
     }
+
     #endregion
 }
