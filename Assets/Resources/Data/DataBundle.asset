@@ -44,7 +44,7 @@ MonoBehaviour:
       idBundle: com.bundle1.pack
       name: Earlybird Bundle
       iconName: chest_1
-      imgIconBundle: {fileID: 21300000, guid: 8604951b53f61de42ba785834b84cc82, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: bc6e8680ac8087341b275df65a042650, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
@@ -130,7 +130,7 @@ MonoBehaviour:
       idBundle: com.bundle2.pack
       name: Beginner Bundle
       iconName: chest_1
-      imgIconBundle: {fileID: 21300000, guid: 8604951b53f61de42ba785834b84cc82, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: db46a80d1d02ccf45ae06320f30db93b, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
@@ -216,7 +216,7 @@ MonoBehaviour:
       idBundle: com.bundle3.pack
       name: Master Bundle
       iconName: chest_2
-      imgIconBundle: {fileID: 21300000, guid: 40523cc18c031ee4eb5002a3effc9635, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: 529167a60e3e4ec42a8ad39b024cd7f2, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
@@ -302,13 +302,13 @@ MonoBehaviour:
       idBundle: com.bundle4.pack
       name: Mega Bundle
       iconName: chest_2
-      imgIconBundle: {fileID: 21300000, guid: 40523cc18c031ee4eb5002a3effc9635, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: 40161f2707bf2a845b1cfd11c419dcb6, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
       limitPurchase: 0
       timeActive: 0
-      isActive: 0
+      isActive: 1
       rate: 0
     - id: 2
       typeResources: booster1
@@ -388,13 +388,13 @@ MonoBehaviour:
       idBundle: com.bundle5.pack
       name: Giant Bundle
       iconName: chest_3
-      imgIconBundle: {fileID: 21300000, guid: 48bdc3d2c6e9899479196dffe9c3f326, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: 1405f2f62c9d29f42b992faf44cef5fa, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
       limitPurchase: 0
       timeActive: 0
-      isActive: 0
+      isActive: 1
       rate: 0
     - id: 2
       typeResources: booster1
@@ -474,13 +474,13 @@ MonoBehaviour:
       idBundle: com.bundle6.pack
       name: Legendary Bundle
       iconName: chest_3
-      imgIconBundle: {fileID: 21300000, guid: 48bdc3d2c6e9899479196dffe9c3f326, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: 1405f2f62c9d29f42b992faf44cef5fa, type: 3}
       productType: NonConsumable
       levelUnlock: 0
       hourActive: 0
       limitPurchase: 0
       timeActive: 0
-      isActive: 0
+      isActive: 1
       rate: 0
     - id: 2
       typeResources: booster1
@@ -560,7 +560,7 @@ MonoBehaviour:
       idBundle: com.specialbundle.pack
       name: Starter Bundle
       iconName: chest_1
-      imgIconBundle: {fileID: 21300000, guid: 8604951b53f61de42ba785834b84cc82, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: b0629a721931e9f48992861e97177ba8, type: 3}
       productType: 
       levelUnlock: 3
       hourActive: 24
@@ -578,7 +578,7 @@ MonoBehaviour:
       idBundle: com.noads1.pack
       name: No ads bundle
       iconName: chest_NoADs
-      imgIconBundle: {fileID: 21300000, guid: 87277fe930322014f9f68cb46277157f, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: dd5fea6fe58aca84f9eae720785cae9b, type: 3}
       productType: 
       levelUnlock: 0
       hourActive: 0
@@ -664,7 +664,7 @@ MonoBehaviour:
       idBundle: com.noads2.pack
       name: No ads bundle(7D)
       iconName: noads7d
-      imgIconBundle: {fileID: 21300000, guid: 8b67693f4205c3e479a40256a36dd37d, type: 3}
+      imgIconBundle: {fileID: 21300000, guid: 5d867f2239d7a8e4a8f01ec2bc35b15f, type: 3}
       productType: 
       levelUnlock: 0
       hourActive: 0
