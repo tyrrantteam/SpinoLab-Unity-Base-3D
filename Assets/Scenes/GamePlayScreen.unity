@@ -2176,6 +2176,7 @@ MonoBehaviour:
   uIGameController: {fileID: 1777120127}
   boosterManager: {fileID: 7278077524512507876}
   SpawnCircleEffectUI: {fileID: 1541897402}
+  _dataLoopLevelController: {fileID: 11400000, guid: 71c24b434a9381f4581e0a1de5e6952e, type: 2}
 --- !u!4 &1324296023
 Transform:
   m_ObjectHideFlags: 0

@@ -23,7 +23,7 @@ public class PopUpWinController : PopupBaseController
     [Header("Gold Text ")] [SerializeField]
     private bool checkClick;
 
-    private DataWinReward winReward;
+    [SerializeField] private DataWinReward winReward;
 
     [SerializeField] private TMP_Text rewardText;
 
@@ -39,7 +39,7 @@ public class PopUpWinController : PopupBaseController
         _level            = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
         levelPreview.text = $"Level {_level} passed";
     }
-    
+
     protected override void OnEnable()
     {
         base.OnEnable();
@@ -126,6 +126,12 @@ public class PopUpWinController : PopupBaseController
     {
         var rewardLevel = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen % 20;
         if (rewardLevel >= 20)
+        {
+            rewardLevel = 0;
+        }
+
+        //todo:
+        if (rewardLevel > winReward.ContentContent.winReward.Count)
         {
             rewardLevel = 0;
         }

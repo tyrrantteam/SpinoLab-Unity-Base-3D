@@ -598,7 +598,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &610272495254854476
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2608,6 +2608,7 @@ MonoBehaviour:
   coinFlyEffect: {fileID: 3462009135516087950}
   process: {fileID: 2395687308720546104}
   levelPreview: {fileID: 8811678791378932516}
+  checkClick: 0
   winReward: {fileID: 11400000, guid: 8545d2cdb59833b41be02fa337b7831d, type: 2}
   rewardText: {fileID: 533147289782356107}
 --- !u!225 &7763775739592057513
