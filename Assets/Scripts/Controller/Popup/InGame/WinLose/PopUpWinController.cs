@@ -12,20 +12,18 @@ public class PopUpWinController : PopupBaseController
 {
     private int _level;
 
-    [FormerlySerializedAs("nextLevelBtn")]
-    [SerializeField] private Button btnContinue;
-    [SerializeField] private Button btnGoldDouble;
-    // [SerializeField] private Button nextProcess;
+    [FormerlySerializedAs("nextLevelBtn")] [SerializeField]
+    private Button btnContinue;
 
-    //[SerializeField] private Button tryAgain;
-    private                  bool                  checkClick;
-    // [SerializeField] private RewardGaugeController rewardGauge;
-    [SerializeField] private CoinRewardFlyEffect    coinFlyEffect;
-    [SerializeField] private GameObject            process;
-    // [SerializeField] private GameObject            textNextMechanic;
-    [SerializeField] private TextMeshProUGUI                  levelPreview;
+    [SerializeField] private Button              btnGoldDouble;
+    [SerializeField] private CoinRewardFlyEffect coinFlyEffect;
+    [SerializeField] private GameObject          process;
+    [SerializeField] private TextMeshProUGUI     levelPreview;
+
     [Header("Gold Text ")] [SerializeField]
-    private DataWinReward winReward;
+    private bool checkClick;
+
+    [SerializeField] private DataWinReward winReward;
 
     [SerializeField] private TMP_Text rewardText;
 
@@ -41,7 +39,6 @@ public class PopUpWinController : PopupBaseController
         _level            = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
         levelPreview.text = $"Level {_level} passed";
     }
-
 
     protected override void OnEnable()
     {
@@ -60,6 +57,7 @@ public class PopUpWinController : PopupBaseController
         if (btnContinue != null)
             btnContinue.interactable = true;
     }
+
     protected override void OnDisable()
     {
         base.OnDisable();
@@ -132,6 +130,12 @@ public class PopUpWinController : PopupBaseController
             rewardLevel = 0;
         }
 
+        //todo:
+        if (rewardLevel > winReward.ContentContent.winReward.Count)
+        {
+            rewardLevel = 0;
+        }
+
         return winReward.ContentContent.winReward[rewardLevel].value;
     }
 
@@ -157,6 +161,7 @@ public class PopUpWinController : PopupBaseController
         //     Invoke(nameof(ActiveBtnNextDecor), 0.65f);
         // });
     }
+
     private void ActiveBtnNextDecor()
     {
         btnContinue.gameObject.SetActive(true);

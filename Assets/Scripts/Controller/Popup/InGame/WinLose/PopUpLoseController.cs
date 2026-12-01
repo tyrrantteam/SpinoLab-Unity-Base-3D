@@ -11,22 +11,39 @@ public class PopUpLoseController : PopupBaseController
     //[SerializeField] private Button homeBtn;
     [SerializeField] private Button             tryAgainBtn;
     [SerializeField] private Button             homeBtn;
-    [SerializeField] private GameObject         headerDecor;
+
     [SerializeField] private GameConfig         gameConfig;
     [SerializeField] private ShopManagerWinLose shopManagerWinLose;
-
+    [SerializeField] private Image bg;
+    [SerializeField] private Sprite normalBG;
+    [SerializeField] private Sprite hardBG;
+    [SerializeField] private Sprite superHardBG;
     protected override void Awake()
     {
         base.Awake();
         shopManagerWinLose.InitBundles(BundleType.Bundle);
         this.RegisterListener(EventID.OnPurchaseIAP, OnPurchaseIAP);
+
+        var currrentDiff = UIGameController.Instance.currentDifficulty;
+        if(currrentDiff <= 3)
+        {
+            bg.sprite = normalBG;
+        }
+        if (currrentDiff <= 5 && currrentDiff > 3)
+        {
+            bg.sprite = hardBG;
+        }
+        if (currrentDiff <= 6 && currrentDiff > 5)
+        {
+            bg.sprite = superHardBG;
+        }
     }
 
 
 
     protected override void OnEnable()
     {
-        Invoke("ActiveHeaderDecor", 0.75f);
+
         Invoke("ActiveBtnNextDecor", 0.75f);
         CheckHomeButtonStatus();
         CheckBtnTryStatus();
@@ -37,11 +54,6 @@ public class PopUpLoseController : PopupBaseController
         tryAgainBtn.gameObject.SetActive(true);
     }
 
-    private void ActiveHeaderDecor()
-    {
-        
-        headerDecor.SetActive(true);
-    }
 
     private void ActiveBtnNextDecor()
     {
