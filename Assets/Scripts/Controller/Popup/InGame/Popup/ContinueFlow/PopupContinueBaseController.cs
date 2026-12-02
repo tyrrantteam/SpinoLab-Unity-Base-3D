@@ -30,8 +30,13 @@ namespace JinGroup.Controller.Popup.InGame.Popup.ContinueFlow
             continueGoldBtn.onClick.AddListener(OnClickContinue);
         }
 
+        protected virtual bool CanProcessButtonClick() => true;
+
         private void OnClickAdsContinue()
         {
+            if (!CanProcessButtonClick())
+                return;
+
             AdsManager.Instance.ShowRewarded(() =>
             {
                 base.OnClosePopup();
@@ -41,6 +46,9 @@ namespace JinGroup.Controller.Popup.InGame.Popup.ContinueFlow
 
         private void OnClickContinue()
         {
+            if (!CanProcessButtonClick())
+                return;
+
             var gold = DataAccountPlayer.PlayerResourceData.gold;
             //to do : check gold cost
             if (gold >= _goldCost)

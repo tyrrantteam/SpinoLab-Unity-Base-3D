@@ -92,7 +92,7 @@ public class UIGameController : SingletonMono<UIGameController>
 
     public void SetWarningInGame()
     {
-        this.PostEvent(EventID.ShowWarningHardLevel);
+        this.PostEvent(EventID.ShowWarningHardLevel, currentDifficulty);
         HapticManager.Instance.PlayHapticWarning();
     }
 
