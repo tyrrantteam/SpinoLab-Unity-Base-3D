@@ -13,6 +13,7 @@ namespace JinGroup.Common.Effect
         MoveToTarget,
         Punch,
         ScaleSquashAndStretch,
-        ScaleBounce
+        ScaleBounce,
+        TextSlide
     }
 }
