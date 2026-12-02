@@ -7,6 +7,7 @@ public class ShowWarningController : MonoBehaviour
     [SerializeField] private GameObject warningHardLevel;
     [SerializeField] private GameObject warningHard;
     [SerializeField] private GameObject warningSuperHard;
+    public int closeHarrdLevel = 1;
     private void Awake()
     {
         this.RegisterListener(EventID.ShowWarningHardLevel, (sender, param) => ShowWarningHardLevel((int)param));
@@ -32,5 +33,14 @@ public class ShowWarningController : MonoBehaviour
        {
             warningSuperHard.SetActive(true);
        }
+
+       Invoke("SetCloseEffect", closeHarrdLevel);
     }
+
+    private void SetCloseEffect()
+    {
+        warningHardLevel.SetActive(false);
+        warningSuperHard.SetActive(false);
+    }
+
 }
