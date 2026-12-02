@@ -87,6 +87,8 @@ GameObject:
   - component: {fileID: 4828033206017542387}
   - component: {fileID: 5743916218069715031}
   - component: {fileID: 7103608260941310562}
+  - component: {fileID: 7984335074266411397}
+  - component: {fileID: 2769446228621233080}
   m_Layer: 5
   m_Name: CloseBtn
   m_TagString: Untagged
@@ -103,7 +105,7 @@ RectTransform:
   m_GameObject: {fileID: 989066684265443975}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.07846496, y: 0.07846496, z: 0.07846496}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 311036998214520978}
@@ -195,6 +197,61 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7984335074266411397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 989066684265443975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c8beb2a6e88104fb62184ad54b4577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &2769446228621233080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 989066684265443975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae8ec263b4ba2bf49a83dbf49eede601, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 1
+  duration: 1
+  fromScale: {x: 0, y: 0, z: 0}
+  toScale: {x: 1, y: 1, z: 1}
+  scaleExtend: 0.1
+  scaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  bounceRatio: 0.7
 --- !u!1 &1049121458644088720
 GameObject:
   m_ObjectHideFlags: 0
@@ -7122,8 +7179,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 16.32, y: -5.447496}
-  m_SizeDelta: {x: 197.75, y: 89.105}
+  m_AnchoredPosition: {x: 24.2262, y: -5.447496}
+  m_SizeDelta: {x: 213.5625, y: 89.105}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &212071015297965290
 CanvasRenderer:

@@ -166,6 +166,7 @@ namespace JinGroup.Common.Effect
                 EffectType.Scale                => gameObject.AddComponent<ScaleEffectUi>(),
                 EffectType.ScaleSquashAndStretch => gameObject.AddComponent<ScaleEffectSquashAndStretch>(),
                 EffectType.ScaleBounce          => gameObject.AddComponent<ScaleEffectBounceUI>(),
+                EffectType.TextSlide            => gameObject.AddComponent<TextSlideEffectUI>(),
                 EffectType.SpawnCircle          => gameObject.AddComponent<SpawnCircleEffectUI>(),
                 EffectType.MoveToTarget         => gameObject.AddComponent<MoveToTargetEffectUI>(),
                 EffectType.Punch                => gameObject.AddComponent<PunchEffectUI>(),
