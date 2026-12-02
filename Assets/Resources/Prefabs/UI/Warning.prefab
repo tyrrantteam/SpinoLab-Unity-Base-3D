@@ -356,6 +356,7 @@ MonoBehaviour:
   warningHardLevel: {fileID: 186833707429015138}
   warningHard: {fileID: 2584485935591527985}
   warningSuperHard: {fileID: 1054449155495966951}
+  closeHarrdLevel: 2
 --- !u!1 &5889500177751816348
 GameObject:
   m_ObjectHideFlags: 0
@@ -459,7 +460,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   canPlayWhenEnable: 1
-  delayStart: 0
+  delayStart: 1
   infiniteLoop: 1
   loopCount: 3
   duration: 1
@@ -754,7 +755,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   canPlayWhenEnable: 1
-  delayStart: 0
+  delayStart: 1
   infiniteLoop: 1
   loopCount: 3
   duration: 1
