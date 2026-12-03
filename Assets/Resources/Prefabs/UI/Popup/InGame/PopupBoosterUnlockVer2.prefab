@@ -37,7 +37,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -861}
+  m_AnchoredPosition: {x: 0, y: -367}
   m_SizeDelta: {x: 753, y: 179.42578}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5100526059145996685
@@ -240,6 +240,8 @@ GameObject:
   - component: {fileID: 8939874446606535907}
   - component: {fileID: 1630752871497841548}
   - component: {fileID: 7682575876465512929}
+  - component: {fileID: 5499748380104932846}
+  - component: {fileID: 7377507193701273961}
   m_Layer: 5
   m_Name: ClaimBtn
   m_TagString: Untagged
@@ -404,6 +406,52 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   bounceRatio: 0.7
+--- !u!114 &5499748380104932846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955992439516180372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67942e716285926488f23944c564ce5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 0
+  delayStart: 0
+  scaleMultiplier: 1.2
+  duration: 0.1
+--- !u!114 &7377507193701273961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 955992439516180372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c3d4e5f6a748980123456789abcdef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  infiniteLoop: 1
+  loopCount: 3
+  duration: 1
+  shineColor: {r: 1, g: 1, b: 1, a: 1}
+  brightness: 1.8
+  beamWidth: 35
+  softness: 0.45
+  angle: 35
+  glossBoost: 1.2
+  enableSecondaryBeam: 1
+  secondaryOffset: -25
+  secondaryWidth: 12
+  secondaryIntensity: 0.5
+  autoCalculateRange: 1
+  customSweepRange: 350
+  delayBetweenLoops: 2
 --- !u!1 &1437233953524792768
 GameObject:
   m_ObjectHideFlags: 0
@@ -927,6 +975,8 @@ GameObject:
   - component: {fileID: 8457628234976991100}
   - component: {fileID: 6622640723419094222}
   - component: {fileID: 6627127745624211558}
+  - component: {fileID: 7533947123691978649}
+  - component: {fileID: 6128636182169855495}
   m_Layer: 5
   m_Name: PreviewMech
   m_TagString: Untagged
@@ -950,7 +1000,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 35}
+  m_AnchoredPosition: {x: 0, y: 16.278845}
   m_SizeDelta: {x: 512, y: 512}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6622640723419094222
@@ -991,6 +1041,37 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7533947123691978649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2979633700394444949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c8beb2a6e88104fb62184ad54b4577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &6128636182169855495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2979633700394444949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ffbbd042f71ca7499b672d443146c9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  infiniteLoop: 1
+  loopCount: 3
+  duration: 1
+  floatStrength: 10
+  ease: 3
 --- !u!1 &2998229458226098148
 GameObject:
   m_ObjectHideFlags: 0

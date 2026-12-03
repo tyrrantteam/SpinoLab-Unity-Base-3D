@@ -1,3 +1,4 @@
+using JinGroup.Controller.Feature;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -7,6 +8,13 @@ public class ShowWarningController : MonoBehaviour
     [SerializeField] private GameObject warningHardLevel;
     [SerializeField] private GameObject warningHard;
     [SerializeField] private GameObject warningSuperHard;
+
+    [SerializeField] private FadeEffectUI fadeEffectUIHard;
+    [SerializeField] private FadeEffectUI fadeEffectUISuperHard;
+
+    [SerializeField] private ScaleEffectUi scaleEffectUISHard;
+    [SerializeField] private ScaleEffectUi scaleEffectUISuperHard;
+
     public int closeHarrdLevel = 1;
     private void Awake()
     {
@@ -39,8 +47,23 @@ public class ShowWarningController : MonoBehaviour
 
     private void SetCloseEffect()
     {
+       
+        fadeEffectUIHard.fromAlpha = 1;
+        fadeEffectUIHard.toAlpha = 0;
+        fadeEffectUIHard.Play();
+        scaleEffectUISHard.Play();
+
+        fadeEffectUISuperHard.fromAlpha = 1;
+        fadeEffectUISuperHard.toAlpha = 0;
+        fadeEffectUISuperHard.Play();
+        scaleEffectUISuperHard.Play();
+
+        Invoke("SetDisable", 1);
+    }
+
+    private void SetDisable()
+    {
         warningHardLevel.SetActive(false);
         warningSuperHard.SetActive(false);
     }
-
 }

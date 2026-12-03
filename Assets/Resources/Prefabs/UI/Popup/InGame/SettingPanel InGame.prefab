@@ -536,6 +536,7 @@ GameObject:
   - component: {fileID: 5851703274363078052}
   - component: {fileID: 1216439718341098049}
   - component: {fileID: 7495863533362700974}
+  - component: {fileID: 2048936922653692041}
   m_Layer: 5
   m_Name: CloseBtn
   m_TagString: Untagged
@@ -715,6 +716,36 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   bounceRatio: 0.7
+--- !u!114 &2048936922653692041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4675318132062465375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c3d4e5f6a748980123456789abcdef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  infiniteLoop: 1
+  loopCount: 3
+  duration: 1
+  shineColor: {r: 1, g: 1, b: 1, a: 1}
+  brightness: 1.8
+  beamWidth: 35
+  softness: 0.45
+  angle: 35
+  glossBoost: 1.2
+  enableSecondaryBeam: 1
+  secondaryOffset: -36
+  secondaryWidth: 12
+  secondaryIntensity: 0.5
+  autoCalculateRange: 1
+  customSweepRange: 350
+  delayBetweenLoops: 1
 --- !u!1 &4817676468878789662
 GameObject:
   m_ObjectHideFlags: 0
