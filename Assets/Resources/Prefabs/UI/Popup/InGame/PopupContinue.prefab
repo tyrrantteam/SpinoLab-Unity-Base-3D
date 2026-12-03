@@ -1170,6 +1170,7 @@ GameObject:
   - component: {fileID: 8573577581833704370}
   - component: {fileID: 8117514485174396053}
   - component: {fileID: 1556038186940665693}
+  - component: {fileID: 7424089810710214796}
   m_Layer: 5
   m_Name: CloseBtn
   m_TagString: Untagged
@@ -1333,6 +1334,22 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   bounceRatio: 0.7
+--- !u!114 &7424089810710214796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6921988333885971392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67942e716285926488f23944c564ce5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 0
+  delayStart: 0
+  scaleMultiplier: 1.2
+  duration: 0.1
 --- !u!1 &7117907802187188852
 GameObject:
   m_ObjectHideFlags: 0

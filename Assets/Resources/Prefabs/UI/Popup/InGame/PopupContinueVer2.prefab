@@ -448,6 +448,8 @@ GameObject:
   - component: {fileID: 8107398245757981627}
   - component: {fileID: 2125098632716284635}
   - component: {fileID: 1246609416262847345}
+  - component: {fileID: 3731548172445744025}
+  - component: {fileID: 1509167691360939928}
   m_Layer: 5
   m_Name: GoldBtn
   m_TagString: Untagged
@@ -559,6 +561,48 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &3731548172445744025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3697301251047909845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c8beb2a6e88104fb62184ad54b4577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1509167691360939928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3697301251047909845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2c3d4e5f6a748980123456789abcdef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  infiniteLoop: 1
+  loopCount: 3
+  duration: 1
+  shineColor: {r: 1, g: 1, b: 1, a: 1}
+  brightness: 1.8
+  beamWidth: 35
+  softness: 0.45
+  angle: 35
+  glossBoost: 1.2
+  enableSecondaryBeam: 1
+  secondaryOffset: -25
+  secondaryWidth: 12
+  secondaryIntensity: 0.5
+  autoCalculateRange: 1
+  customSweepRange: 350
+  delayBetweenLoops: 2
 --- !u!1 &3750204603652021850
 GameObject:
   m_ObjectHideFlags: 0
@@ -913,6 +957,8 @@ GameObject:
   - component: {fileID: 8321813647927533785}
   - component: {fileID: 6100705858386381355}
   - component: {fileID: 6561429279358542778}
+  - component: {fileID: 6877246645083322484}
+  - component: {fileID: 7851162420904015181}
   m_Layer: 5
   m_Name: Decor
   m_TagString: Untagged
@@ -1036,6 +1082,63 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &6877246645083322484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5594400019725482555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2c8beb2a6e88104fb62184ad54b4577, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7851162420904015181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5594400019725482555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64e9ee2a27e5cab479bf8dbe05a4f367, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  targetText: {fileID: 0}
+  durationMode: 0
+  duration: 0.8
+  charactersPerSecond: 20
+  revealCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  charEase: 5
+  softCharacterCount: 3
+  slideOffset: {x: -15, y: 0}
 --- !u!1 &6772065371139562672
 GameObject:
   m_ObjectHideFlags: 0
@@ -1229,6 +1332,11 @@ MonoBehaviour:
   goldCostText: {fileID: 347409675923852494}
   gameConfig: {fileID: 0}
   canvasGroup: {fileID: 4961905064378711775}
+  fadeOutDuration: 0.25
+  fadeInDuration: 0.15
+  holdDelay: 0
+  buttonHoldDelay: 0.2
+  fadeEase: 5
 --- !u!1 &6921988333885971392
 GameObject:
   m_ObjectHideFlags: 0
