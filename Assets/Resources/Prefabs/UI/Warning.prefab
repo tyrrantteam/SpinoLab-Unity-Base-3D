@@ -356,6 +356,10 @@ MonoBehaviour:
   warningHardLevel: {fileID: 186833707429015138}
   warningHard: {fileID: 2584485935591527985}
   warningSuperHard: {fileID: 1054449155495966951}
+  fadeEffectUIHard: {fileID: 5728739008434263920}
+  fadeEffectUISuperHard: {fileID: 523375391084732585}
+  scaleEffectUISHard: {fileID: 6393402680470650008}
+  scaleEffectUISuperHard: {fileID: 3429920996494374840}
   closeHarrdLevel: 2
 --- !u!1 &5889500177751816348
 GameObject:
@@ -371,6 +375,7 @@ GameObject:
   - component: {fileID: 7691541838362134212}
   - component: {fileID: 1881013349795620283}
   - component: {fileID: 7123814907995401247}
+  - component: {fileID: 6393402680470650008}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -510,6 +515,47 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   bounceRatio: 0.7
+--- !u!114 &6393402680470650008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5889500177751816348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c018689ba850574f914d9f4f6f4a25d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 0
+  delayStart: 0
+  duration: 1
+  fromScale: {x: 1, y: 1, z: 1}
+  toScale: {x: 0, y: 0, z: 0}
+  scaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &6549207414929013890
 GameObject:
   m_ObjectHideFlags: 0
@@ -666,6 +712,7 @@ GameObject:
   - component: {fileID: 8939050635447399769}
   - component: {fileID: 6136772476085358955}
   - component: {fileID: 284074495126354341}
+  - component: {fileID: 3429920996494374840}
   m_Layer: 0
   m_Name: Title
   m_TagString: Untagged
@@ -682,7 +729,7 @@ RectTransform:
   m_GameObject: {fileID: 7937932193731775712}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.1965017, y: 1.1965017, z: 1.1965017}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 5907951483536592916}
@@ -805,6 +852,47 @@ MonoBehaviour:
     m_PostInfinity: 2
     m_RotationOrder: 4
   bounceRatio: 0.7
+--- !u!114 &3429920996494374840
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7937932193731775712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c018689ba850574f914d9f4f6f4a25d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  canPlayWhenEnable: 1
+  delayStart: 0
+  duration: 1
+  fromScale: {x: 1, y: 1, z: 1}
+  toScale: {x: 0, y: 0, z: 0}
+  scaleCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &8577672677770212465
 GameObject:
   m_ObjectHideFlags: 0
