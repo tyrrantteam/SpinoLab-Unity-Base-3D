@@ -105,7 +105,7 @@ RectTransform:
   m_GameObject: {fileID: 989066684265443975}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.07846496, y: 0.07846496, z: 0.07846496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 311036998214520978}
@@ -251,7 +251,7 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  bounceRatio: 0.7
+  bounceRatio: 0.309
 --- !u!1 &1049121458644088720
 GameObject:
   m_ObjectHideFlags: 0
@@ -7247,7 +7247,7 @@ MonoBehaviour:
   secondaryIntensity: 0.5
   autoCalculateRange: 1
   customSweepRange: 350
-  delayBetweenLoops: 2
+  delayBetweenLoops: 1
 --- !u!1 &7213340084520043136
 GameObject:
   m_ObjectHideFlags: 0
