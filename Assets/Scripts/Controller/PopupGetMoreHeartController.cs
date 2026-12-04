@@ -217,6 +217,8 @@ public class PopupGetMoreHeartController : PopupBaseController
     {
         if (_isProcessing) return;
 
+        AnalyticManager.Instance.ClaimHeartAds();
+
         if (!AdsManager.IsNull)
         {
             AdsManager.Instance.ShowRewarded(() =>
@@ -281,6 +283,8 @@ public class PopupGetMoreHeartController : PopupBaseController
     public bool ClaimFromGold(bool autoClose = true)
     {
         if (_isProcessing) return false;
+        
+        AnalyticManager.Instance.ClaimHeartGold();
 
         EnsureData();
         int price = _dataHeartController != null ? _dataHeartController.PriceHeart : 190;
