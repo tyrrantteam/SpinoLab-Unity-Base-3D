@@ -29,6 +29,29 @@ public class AnalyticManager : SingletonMono<AnalyticManager>
         GameDebug.Log("Try again Level: " + levelInfor);
     }
 
+    public void ContinueClickAds()
+    {
+        var levelInfor = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
+        GameDebug.Log("Continue ADS click Level: " + levelInfor);
+    }
+
+    public void ContinueClickGold()
+    {
+        var levelInfor = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
+        GameDebug.Log("Continue Gold click Level: " + levelInfor);
+    }
+
+    public void ClaimHeartAds()
+    {
+        var levelInfor = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
+        GameDebug.Log("Claim Heart ADS click Level: " + levelInfor);
+    }
+
+    public void ClaimHeartGold()
+    {
+        var levelInfor = DataAccountPlayer.PlayerPointProcessData.currentlevelShowScreen;
+        GameDebug.Log("Claim Heart Gold click Level: " + levelInfor);
+    }
 
     public void BoosterUsing(BoosterType boosterType)
     {
