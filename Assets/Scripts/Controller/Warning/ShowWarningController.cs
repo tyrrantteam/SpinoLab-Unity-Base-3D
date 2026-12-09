@@ -65,5 +65,6 @@ public class ShowWarningController : MonoBehaviour
     {
         warningHardLevel.SetActive(false);
         warningSuperHard.SetActive(false);
+        warningHard.SetActive(false);
     }
 }
