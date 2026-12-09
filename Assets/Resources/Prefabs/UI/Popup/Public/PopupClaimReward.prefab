@@ -350,7 +350,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: aa577fe9c1a2a32498f08d9aaa87d641, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cc08c755fe9049c47a2348dd3f4a7a73, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -372,10 +372,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd742b05c1a492d42a7943e189c25eeb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canplayWhenEnable: 1
-  delayActive: 0
-  spriteChest: {fileID: 0}
-  openChestSprite: {fileID: 21300000, guid: cc08c755fe9049c47a2348dd3f4a7a73, type: 3}
+  canPlayWhenEnable: 1
+  delayStart: 0
+  spriteChest: {fileID: 6860386815125563632}
+  openChestSprite: {fileID: 21300000, guid: aa577fe9c1a2a32498f08d9aaa87d641, type: 3}
   duration: 1
   shakeAngle: 6
   frequency: 14
