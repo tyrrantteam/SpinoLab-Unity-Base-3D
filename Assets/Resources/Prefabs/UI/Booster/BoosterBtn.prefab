@@ -723,8 +723,6 @@ MonoBehaviour:
   lockIcon: {fileID: 3773643875901847155}
   boosterBtn: {fileID: 8314239936714991737}
   effect: {fileID: 6783024880647460149}
-  countUpDuration: 1.5
-  countUpEase: 5
   _myPlayer: {fileID: 2843347932274412453}
 --- !u!114 &2186071950787868559
 MonoBehaviour:
@@ -750,7 +748,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 300c85da61412524d93f23e700f45374, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canPlayWhenEnable: 1
+  canPlayWhenEnable: 0
   delayStart: 0
   duration: 0.5
   restScale: {x: 1, y: 1, z: 1}
@@ -916,7 +914,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67942e716285926488f23944c564ce5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canPlayWhenEnable: 1
+  canPlayWhenEnable: 0
   delayStart: 0
   scaleMultiplier: 1.2
   duration: 0.1
@@ -1318,7 +1316,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40.15
+  m_fontSize: 41.15
   m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 1
