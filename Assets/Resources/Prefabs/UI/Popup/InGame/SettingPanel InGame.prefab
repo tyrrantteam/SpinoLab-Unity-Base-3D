@@ -436,7 +436,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0.29996, y: 211}
+  m_AnchoredPosition: {x: 0.29996, y: 166}
   m_SizeDelta: {x: 673.3, y: 196.6327}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8871526709017413918
@@ -560,7 +560,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -28.6, y: -65}
+  m_AnchoredPosition: {x: -27, y: -74}
   m_SizeDelta: {x: 142, y: 148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6277389237385787305
@@ -788,8 +788,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.4, y: -15.2}
-  m_SizeDelta: {x: 877, y: 1109.3}
+  m_AnchoredPosition: {x: -0.2, y: -20.6}
+  m_SizeDelta: {x: 840.1, y: 1063.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7381216673167629851
 CanvasRenderer:
@@ -1094,8 +1094,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -1.8, y: -39.5}
-  m_SizeDelta: {x: 675.19995, y: 210.99998}
+  m_AnchoredPosition: {x: 2, y: -64.5}
+  m_SizeDelta: {x: 627.3, y: 197.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3698898520649657144
 CanvasRenderer:
@@ -1171,7 +1171,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0.3, y: 437}
+  m_AnchoredPosition: {x: 0.3, y: 377}
   m_SizeDelta: {x: 673.3, y: 196.6327}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8500188780103065047
@@ -1574,7 +1574,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7812037246285309011, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 190
+      value: 142
       objectReference: {fileID: 0}
     - target: {fileID: 7812037246285309011, guid: d2a4123f853a4ee4695facccbd50abf0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
