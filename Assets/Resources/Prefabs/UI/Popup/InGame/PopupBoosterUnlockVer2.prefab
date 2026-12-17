@@ -35,9 +35,9 @@ RectTransform:
   - {fileID: 1890552364995314296}
   m_Father: {fileID: 932800462058277803}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -367}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 635}
   m_SizeDelta: {x: 753, y: 179.42578}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5100526059145996685
@@ -1688,7 +1688,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7c018689ba850574f914d9f4f6f4a25d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  canPlayWhenEnable: 1
+  canPlayWhenEnable: 0
   delayStart: 0
   duration: 1
   fromScale: {x: 1, y: 1, z: 1}
@@ -1809,8 +1809,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 82.4
-  m_fontSizeBase: 82.4
+  m_fontSize: 80
+  m_fontSizeBase: 80
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2178,10 +2178,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 314826247590045355}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: 0, y: 123.95947}
-  m_SizeDelta: {x: 0, y: 247.9189}
+  m_SizeDelta: {x: 808.94, y: 247.9189}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3992932292978637458
 CanvasRenderer:
@@ -2308,7 +2308,7 @@ MonoBehaviour:
   delayStart: 0
   targetText: {fileID: 511317753831530082}
   durationMode: 0
-  duration: 0.8
+  duration: 0.5
   charactersPerSecond: 20
   revealCurve:
     serializedVersion: 2

@@ -467,11 +467,13 @@ public class PopupLuckySpinController : PopupBaseController
             UpdateUI();
         };
 
-        // 1: Nếu quay bằng Ads thì không reset tiến trình, giữ nguyên tiến trình hiện tại.
-        // Chỉ reset khi quay bằng nút Spin tiến trình thông thường.
+        // 1: Nếu quay bằng Ads thì không trừ tiến trình, giữ nguyên tiến trình hiện tại.
+        // Chỉ trừ theo milestone khi quay bằng nút Spin tiến trình thông thường.
         if (!_isAdsSpin)
         {
-            DataAccountPlayer.PlayerLuckySpinData.ResetProcess();
+            DataAccountPlayer.PlayerLuckySpinData.ResetProcess(_mileStoneSpin);
+            this.PostEvent(EventID.luckySpinUpdate);
+            NotifyManager.RefreshAllNoti();
         }
 
         // 2: Mở lại khả năng tương tác cho nút spin & spin Ads
