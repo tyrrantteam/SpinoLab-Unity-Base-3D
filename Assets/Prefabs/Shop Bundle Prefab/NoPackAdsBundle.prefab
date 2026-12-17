@@ -264,6 +264,10 @@ PrefabInstance:
       propertyPath: m_PreserveAspect
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6430521204199075827, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: fa40d09dd3c718c46975f43ab3981947, type: 3}
     - target: {fileID: 7086674542652030801, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_Text
       value: VIP PASS (1 day)
@@ -310,7 +314,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7594444615524877247, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_fontSize
-      value: 63.15
+      value: 67
       objectReference: {fileID: 0}
     - target: {fileID: 7594444615524877247, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_margin.w
@@ -358,11 +362,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8170080769173961688, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 0
+      value: -10.173
       objectReference: {fileID: 0}
     - target: {fileID: 8170080769173961688, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 0
+      value: -9.1697
+      objectReference: {fileID: 0}
+    - target: {fileID: 8170080769173961688, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.000030517578
+      objectReference: {fileID: 0}
+    - target: {fileID: 8170080769173961688, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1.8900986
       objectReference: {fileID: 0}
     - target: {fileID: 8243522985912625769, guid: c212094bca0f84f479a4d2f1bea3fde5, type: 3}
       propertyPath: m_Sprite
