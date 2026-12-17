@@ -3102,6 +3102,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   goldHeader: {fileID: 832164588}
+  heartHeader: {fileID: 3208714878366642052}
   retryBtn: {fileID: 1201101189}
   settingBtn: {fileID: 84855891}
   levelHodler: {fileID: 956898234}
@@ -3516,37 +3517,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 79484262}
     m_Modifications:
-    - target: {fileID: 1003051662932340392, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1126192466493218114, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_fontSize
-      value: 54.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 1126192466493218114, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_margin.w
-      value: 21.48757
-      objectReference: {fileID: 0}
-    - target: {fileID: 1126192466493218114, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_margin.x
-      value: 37.83692
-      objectReference: {fileID: 0}
-    - target: {fileID: 1126192466493218114, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_margin.y
-      value: 15.41495
-      objectReference: {fileID: 0}
-    - target: {fileID: 1126192466493218114, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_margin.z
-      value: 35.034206
-      objectReference: {fileID: 0}
-    - target: {fileID: 5405512078253116983, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
+    - target: {fileID: 2710811883824087191, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5607844390094555303, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_fontSize
-      value: 43.15
+      value: -119.79999
       objectReference: {fileID: 0}
     - target: {fileID: 6880453522908530077, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
       propertyPath: m_Pivot.x
@@ -3628,35 +3601,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7038334863668941896, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 307
-      objectReference: {fileID: 0}
-    - target: {fileID: 7038334863668941896, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 110.32813
-      objectReference: {fileID: 0}
-    - target: {fileID: 7066376346492012935, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 8636219cc8f838c49bc5948470642fa6, type: 3}
-    - target: {fileID: 7066376346492012935, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_PreserveAspect
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7131112570706143797, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
       propertyPath: m_Name
       value: HeaderSafeZone
-      objectReference: {fileID: 0}
-    - target: {fileID: 7131112570706143797, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
+--- !u!114 &3208714878366642052 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5864500214630743921, guid: 5dba5f895a72cc44fa6cf180272db20f, type: 3}
+  m_PrefabInstance: {fileID: 3208714878366642051}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e758a9957bed473ca761b7c64cd5ddda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &4152064351335759095
 PrefabInstance:
   m_ObjectHideFlags: 0

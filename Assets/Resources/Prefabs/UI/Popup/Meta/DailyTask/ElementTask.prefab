@@ -73,7 +73,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 34e59c81e58ba60499f7071344808ab6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d19865e76d482784381f1a51d2588401, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -501,7 +501,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 67c4f0a56eb9b934d88ec0961ce76c40, type: 3}
+  m_Sprite: {fileID: 21300000, guid: d16b5b422b196bd409fb9092f8d0aaf5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -888,7 +888,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 68.7
+  m_fontSize: 70.4
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -997,7 +997,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1a3f37871b366a3458735c7820996242, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cf3a44665588d9c4a8a90d9f9e2bae89, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1290,6 +1290,10 @@ PrefabInstance:
     - target: {fileID: 3845090717119119552, guid: c7671e1821ef51247aab00436909b937, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 32.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4417340736360219415, guid: c7671e1821ef51247aab00436909b937, type: 3}
+      propertyPath: m_fontSize
+      value: 55.8
       objectReference: {fileID: 0}
     - target: {fileID: 4417340736360219415, guid: c7671e1821ef51247aab00436909b937, type: 3}
       propertyPath: m_sharedMaterial

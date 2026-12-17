@@ -254,7 +254,7 @@ public class PopupDailyTaskController : PopupBaseController
             if (_dataDailyTask != null)
             {
                 _dataDailyTask.timeCountingReset = remaining;
-                _dataDailyTask.resetTimeDisplay = string.Format("Reset After : {0:D2}:{1:D2}:{2:D2}",
+                _dataDailyTask.resetTimeDisplay = string.Format("{0:D2}:{1:D2}:{2:D2}",
                     (int)remaining.TotalHours,
                     remaining.Minutes,
                     remaining.Seconds);
@@ -262,7 +262,7 @@ public class PopupDailyTaskController : PopupBaseController
 
             if (timeCountingReset != null)
             {
-                timeCountingReset.text = string.Format("Reset After : {0:D2}:{1:D2}:{2:D2}",
+                timeCountingReset.text = string.Format("{0:D2}:{1:D2}:{2:D2}",
                     (int)remaining.TotalHours,
                     remaining.Minutes,
                     remaining.Seconds);

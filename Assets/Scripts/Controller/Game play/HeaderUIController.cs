@@ -11,6 +11,7 @@ using UnityEngine.UI;
 public class HeaderUIController : MonoBehaviour
 {
     [SerializeField] private GoldResourcesHeader goldHeader;
+    [SerializeField] private HeartResourcesHeader heartHeader;
     [SerializeField] private Button retryBtn;
     [SerializeField] private Button settingBtn;
     [SerializeField] private GameObject levelHodler;
@@ -56,10 +57,12 @@ public class HeaderUIController : MonoBehaviour
         if (_usingResourceInGame)
         {
             goldHeader.gameObject.SetActive(true);
+            heartHeader.gameObject.SetActive(true);
         }
         else
         {
             goldHeader.gameObject.SetActive(false);
+            heartHeader.gameObject.SetActive(false);
         }
     }
 
