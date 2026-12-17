@@ -13,6 +13,12 @@ public class PlayerLuckySpinData
         DataAccountPlayer.SavePlayerLuckySpinData();
     }
 
+    public void ResetProcess(int mileStone)
+    {
+        currentLevelProcess = Mathf.Max(0, currentLevelProcess - mileStone);
+        DataAccountPlayer.SavePlayerLuckySpinData();
+    }
+
     public void ResetProcess()
     {
         currentLevelProcess = 0;
