@@ -14,6 +14,9 @@ public class PopupBundleBaseController : PopupBaseController
     [SerializeField] private Button                       purchaseBtn;
     [SerializeField] private TextMeshProUGUI              priceTxt;
 
+    /// <summary>Ô hiển thị tổng gold người chơi nhận được từ bundle (cộng mọi dòng typeResources = gold).</summary>
+    [SerializeField] protected ModuleRewardController goldValue;
+
     protected bool HasBundleData => bundleData != null && bundleData.Count > 0;
 
     protected override void Awake()
@@ -37,6 +40,7 @@ public class PopupBundleBaseController : PopupBaseController
     protected override void InitData()
     {
         base.InitData();
+        UpdateGoldValue();
         if (!HasBundleData)
         {
             GameDebug.LogWarning($"[{GetType().Name}] Không có dữ liệu bundle!");
@@ -109,6 +113,36 @@ public class PopupBundleBaseController : PopupBaseController
     public void InitDataForReward(List<BundleReward> rewardList)
     {
         RewardHelper.ShowRewards(rewards, rewardList);
+    }
+
+    protected void UpdateGoldValue()
+    {
+        if (goldValue == null)
+            return;
+
+        int gold = CalculateBundleGold();
+        goldValue.gameObject.SetActive(gold > 0);
+        if (gold > 0)
+            goldValue.InitData(new dataItem { typeReward = TypeResources.gold, value = gold });
+    }
+
+    protected int CalculateBundleGold()
+    {
+        if (!HasBundleData)
+            return 0;
+
+        int total = 0;
+        foreach (var reward in bundleData)
+        {
+            if (reward != null
+                && System.Enum.TryParse(reward.typeResources, true, out TypeResources type)
+                && type == TypeResources.gold)
+            {
+                total += reward.value;
+            }
+        }
+
+        return total;
     }
 
     private void SetPurchaseInteractable(bool value)
